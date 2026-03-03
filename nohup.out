@@ -1,0 +1,16 @@
+Watching for file changes with StatReloader
+[03/Mar/2026 14:42:21] "GET /api/users/ HTTP/1.1" 200 2517
+[03/Mar/2026 14:42:21] "GET /api/teams/ HTTP/1.1" 200 447
+[03/Mar/2026 14:42:22] "GET /api/activities/ HTTP/1.1" 200 8440
+[03/Mar/2026 14:42:22] "GET /api/leaderboard/ HTTP/1.1" 200 1671
+[03/Mar/2026 14:42:23] "GET /api/workouts/ HTTP/1.1" 200 1220
+/workspaces/skills-build-applications-w-copilot-agent-mode/octofit-tracker/backend/octofit_tracker/octofit_tracker/urls.py changed, reloading.
+Performing system checks...
+
+System check identified no issues (0 silenced).
+March 03, 2026 - 14:42:17
+Django version 4.1.7, using settings 'octofit_tracker.settings'
+Starting development server at http://0.0.0.0:8000/
+Quit the server with CONTROL-C.
+Watching for file changes with StatReloader
+[03/Mar/2026 14:42:55] "GET /api/ HTTP/1.1" 200 559
